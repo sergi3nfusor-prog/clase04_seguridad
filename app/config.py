@@ -13,7 +13,8 @@ class Config:
     SECRET_KEY = os.getenv("SECRET_KEY", "dev-change-me")
     SQLALCHEMY_DATABASE_URI = os.getenv(
         "DATABASE_URL",
-        "postgresql+psycopg2://postgres:123456@localhost:5432/cafe_andino",
+        #"postgresql+psycopg2://postgres:123456@localhost:5432/cafe_andino",
+        "postgresql+psycopg2://user_cafe_andino:C3xNSzijvQd6tLdBvWUlAevvMPEI3Xst@dpg-d8c25asua31s739kj420-a.oregon-postgres.render.com/cafe_andino",
     )
     SQLALCHEMY_TRACK_MODIFICATIONS = False
 
